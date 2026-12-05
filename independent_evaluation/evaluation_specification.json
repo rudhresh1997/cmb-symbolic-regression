@@ -1,0 +1,247 @@
+{
+  "version": "independent-evaluation-1.0",
+  "status": "FROZEN_BEFORE_MODEL_EVALUATION",
+  "git_commit": "7014963b7ce07bbb2d993b1c20ec10b29fd7e6b2",
+  "source_sampling_cell": {
+    "notebook": "cmb_pysr_final.ipynb",
+    "cell_id": "ccf097f5",
+    "zero_based_index": 2
+  },
+  "parameter_order": [
+    "n_s",
+    "log_As",
+    "omega_b",
+    "omega_cdm",
+    "tau"
+  ],
+  "source_name_mapping": {
+    "log_A_s": "log_As"
+  },
+  "lower_bounds": [
+    0.94,
+    2.9,
+    0.02,
+    0.11,
+    0.03
+  ],
+  "upper_bounds": [
+    1.0,
+    3.2,
+    0.024,
+    0.14,
+    0.08
+  ],
+  "population": {
+    "n": 200,
+    "seed": 20261101,
+    "sampler": "scipy.stats.qmc.LatinHypercube",
+    "options": "defaults of recorded SciPy version; legacy seed argument",
+    "role": "evaluation only; no tuning or model selection",
+    "case_ids": "0 through 199 in generated order",
+    "parameters_npy_sha256": "66d7f931f06d441959aa2a8c727deec7192d4518a46a67eae453b1b60ebf06da"
+  },
+  "symbolic_models": [
+    {
+      "parameter": "n_s",
+      "row_position": 7,
+      "file": "pysr_restricted_model_n_s.pkl"
+    },
+    {
+      "parameter": "log_As",
+      "row_position": 9,
+      "file": "pysr_restricted_model_log_As.pkl"
+    },
+    {
+      "parameter": "omega_b",
+      "row_position": 1,
+      "file": "pysr_restricted_model_omega_b_engineered.pkl"
+    },
+    {
+      "parameter": "omega_cdm",
+      "row_position": 4,
+      "file": "pysr_restricted_model_omega_cdm.pkl"
+    },
+    {
+      "parameter": "tau",
+      "row_position": 9,
+      "file": "pysr_restricted_model_tau.pkl"
+    }
+  ],
+  "baseline_model_files": [
+    "models/robustness/baseline_RandomForest_n_s.pkl",
+    "models/robustness/baseline_RandomForest_log_As.pkl",
+    "models/robustness/baseline_RandomForest_omega_b.pkl",
+    "models/robustness/baseline_RandomForest_omega_cdm.pkl",
+    "models/robustness/baseline_RandomForest_tau.pkl",
+    "models/robustness/baseline_MLP_n_s.pkl",
+    "models/robustness/baseline_MLP_log_As.pkl",
+    "models/robustness/baseline_MLP_omega_b.pkl",
+    "models/robustness/baseline_MLP_omega_cdm.pkl",
+    "models/robustness/baseline_MLP_tau.pkl"
+  ],
+  "input_sha256": {
+    "cmb_spectra_data.npz": "183349265f49311168db02fd4e14f3b4bb153350e733c00e3ed722d1d9a419c7",
+    "camb_spectra_scaler.pkl": "548ed040b23e4f29d2b812181dc4fc6dbc6f0345ad57f27565c0de55502deedd",
+    "omega_b_feature_scaler.pkl": "e0d511375b12126d86a631871c3e0d0d4dd91c766af0ab69042f787edab43aae",
+    "pysr_restricted_model_n_s.pkl": "49dfa1242ab1ccd3b1b2c43c47b293ed76457ef76c0d47c302a79eda6137fad2",
+    "pysr_restricted_model_log_As.pkl": "3f3630ff9de9cfa5b82769576000e4595f03b4e2c7a1f4e4be97c0cb50b6a40e",
+    "pysr_restricted_model_omega_b_engineered.pkl": "374c2e1fe46441b5722ad836b4eba1fb06cb17f78c5bbdceb571774286340a62",
+    "pysr_restricted_model_omega_cdm.pkl": "dfef434a9aed5f0b84677f9f398cb3bf38d1a28c4b812b0e30a07e727187c9d9",
+    "pysr_restricted_model_tau.pkl": "45d404c4694408ad904af70df5054d0ceffcb5c4223e4b024dfe891755c9713d",
+    "models/robustness/baseline_RandomForest_n_s.pkl": "a4bd27b4e065039ec49017440d5c3797a553bb9b397c68b295de8e180642548e",
+    "models/robustness/baseline_RandomForest_log_As.pkl": "1da22b2bdfbe0227cb63d3d64b4311b6616010122b4c9139f9d4153e3a6fbc6f",
+    "models/robustness/baseline_RandomForest_omega_b.pkl": "bc1e881aa94500bc16acd336a54d359166933f66b328eaec34b5bcc05e22e83e",
+    "models/robustness/baseline_RandomForest_omega_cdm.pkl": "72abb8e86496684f967dbcffaf6bb54f80b7046bb93935738cfc002fd369df59",
+    "models/robustness/baseline_RandomForest_tau.pkl": "190128b6e712943dfdc21ca57231bc307664f0199d90d275f013a25308c63ef5",
+    "models/robustness/baseline_MLP_n_s.pkl": "bdbc5ec999eced3677532253e56b3c6fdb3759713b8dea50df586c75db1cc058",
+    "models/robustness/baseline_MLP_log_As.pkl": "be3610b01459b87b0d3adb608cee8e8aeaca0839211a9bfb95534cd6dbaceebb",
+    "models/robustness/baseline_MLP_omega_b.pkl": "f9d997e11e08575bb4def8467a5e12694cf194e77a67b85eeca1ab54af257d70",
+    "models/robustness/baseline_MLP_omega_cdm.pkl": "81d7e216b6b1e28c0a0faae5bf775931968bca7f67e6041ae77322af1d4a6198",
+    "models/robustness/baseline_MLP_tau.pkl": "40f6efdeaaeb2fa26908f3eb51fbded2cb52d222281f2d55dca1143e349f62cc"
+  },
+  "preprocessing": {
+    "spectra": "raw unlensed Cl in muK^2; TT then TE then EE",
+    "ell": "2 through 1001 inclusive",
+    "spectral_scaler": "saved camb_spectra_scaler.pkl; no refit",
+    "engineered_peak_slices": [
+      [
+        215,
+        226
+      ],
+      [
+        535,
+        546
+      ],
+      [
+        795,
+        806
+      ]
+    ],
+    "slice_convention": "zero-based, end-exclusive TT columns",
+    "engineered_features": [
+      "p1",
+      "p2",
+      "p3",
+      "p1/(p2+1e-12)",
+      "p1/(p3+1e-12)",
+      "p2/(p3+1e-12)",
+      "(p1-p2)/(p1+p2+1e-12)",
+      "(p1-p3)/(p1+p3+1e-12)"
+    ],
+    "engineered_scaler": "saved omega_b_feature_scaler.pkl; no refit",
+    "targets": "physical parameter coordinates; log_As stays logarithmic",
+    "MLP": "saved TransformedTargetRegressor handles inverse scaling"
+  },
+  "camb": {
+    "version": "1.6.2",
+    "procedure": "same parameter-setting sequence as passed pilot",
+    "H0": 67.5,
+    "As": "exp(log_As)/1e10",
+    "WantScalars": true,
+    "WantTensors": false,
+    "DoLensing": false,
+    "set_for_lmax": 1002,
+    "lens_potential_accuracy": 0,
+    "output_lmax": 1001,
+    "raw_cl": true,
+    "CMB_unit": "muK",
+    "resolved_parameters": "save configuration for every attempted call"
+  },
+  "parameter_metrics": {
+    "per_model_per_parameter": [
+      "R2",
+      "MAE",
+      "RMSE",
+      "maximum_absolute_error"
+    ],
+    "nonfinite_predictions": "report counts; full-population metrics unavailable if nonfinite; any finite-only metrics explicitly labelled",
+    "range_violations": "report counts and magnitudes; never clip"
+  },
+  "representative_cases": {
+    "ranking": "sqrt(mean(((SR_prediction-truth)/(upper-lower))**2))",
+    "nonfinite_score": "positive infinity",
+    "tie_break": "ascending case_id",
+    "quantiles": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      1
+    ],
+    "sorted_positions_zero_based": [
+      0,
+      50,
+      100,
+      149,
+      179,
+      199
+    ],
+    "replacement_of_failed_cases": false
+  },
+  "forward_calls": {
+    "new_reference": 200,
+    "joint_SR": 200,
+    "joint_baselines_on_six_cases": 12,
+    "conditional_SR_on_six_cases": 30,
+    "maximum": 442,
+    "retries": 0,
+    "joint_definition": "all five parameters predicted by the same family",
+    "conditional_definition": "one SR parameter substituted; other four true"
+  },
+  "spectrum_metrics": {
+    "residual": "regenerated minus reference",
+    "normalization": {
+      "TT": "reference TT",
+      "TE": "sqrt(reference TT * reference EE)",
+      "EE": "reference EE"
+    },
+    "per_case_channel": [
+      "RMS normalized residual",
+      "max absolute normalized residual"
+    ],
+    "population_summary": "median, p90, p95, maximum; report failure denominator",
+    "population_quantiles": "numpy.quantile(method='linear')",
+    "plots": "Dl=ell*(ell+1)*Cl/(2*pi); signed TE; residual panels dimensionless",
+    "accuracy_claim_threshold": "none imposed; report measured performance"
+  },
+  "execution_limits": {
+    "sequential_workers": 1,
+    "OMP_NUM_THREADS": 2,
+    "total_active_experiment_wall_seconds": 1800,
+    "per_CAMB_call_timeout_seconds": 60,
+    "new_training": false,
+    "noise_experiments": false
+  },
+  "stopping_rules": [
+    "Stop on changed input hashes or software-version mismatch.",
+    "Stop on any failed reference-spectrum calculation.",
+    "Stop on timeout or resource limit; preserve partial outputs.",
+    "Record invalid predictions or predicted-spectrum errors without substitution.",
+    "Stop after three consecutive attempted predicted-spectrum CAMB errors.",
+    "No tuning, clipping, resampling, or replacement to improve results."
+  ],
+  "environment": {
+    "python": "3.12.11",
+    "machine": "arm64",
+    "packages": {
+      "numpy": "2.3.2",
+      "scipy": "1.16.1",
+      "pandas": "3.0.2",
+      "scikit-learn": "1.7.1",
+      "camb": "1.6.2",
+      "pysr": "1.5.9",
+      "sympy": "1.14.0",
+      "joblib": "1.5.1"
+    }
+  },
+  "preflight": {
+    "historical_parameter_max_abs_difference": 0.0,
+    "minimum_normalized_Linf_distance_to_archive": 0.037719354980319114,
+    "new_population_unique": true,
+    "latin_hypercube_strata_pass": true,
+    "generator_reproduces_population_exactly": true,
+    "spectra_generated": 0,
+    "models_evaluated": 0
+  }
+}

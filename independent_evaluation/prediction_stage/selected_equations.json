@@ -1,0 +1,32 @@
+[
+  {
+    "parameter": "n_s",
+    "file": "pysr_restricted_model_n_s.pkl",
+    "row_position": 7,
+    "equation": "(((x2073 * 0.0033236402) + -0.037307825) * ((x2053 - x2454) + (x2431 - x750))) + 0.96965224"
+  },
+  {
+    "parameter": "log_As",
+    "file": "pysr_restricted_model_log_As.pkl",
+    "row_position": 9,
+    "equation": "log(x812 + (((x754 + ((x1006 + (x1570 + x1008)) * -0.20393687)) + x1005) + 21.183264))"
+  },
+  {
+    "parameter": "omega_b",
+    "file": "pysr_restricted_model_omega_b_engineered.pkl",
+    "row_position": 1,
+    "equation": "(x3 * 0.0010301905) + 0.022005528"
+  },
+  {
+    "parameter": "omega_cdm",
+    "file": "pysr_restricted_model_omega_cdm.pkl",
+    "row_position": 4,
+    "equation": "((x1840 * 0.011663058) - ((x1296 + 3.6445718) * (((x930 + 0.8987217) + x1725) * -0.00084133167))) - -0.12191176"
+  },
+  {
+    "parameter": "tau",
+    "file": "pysr_restricted_model_tau.pkl",
+    "row_position": 9,
+    "equation": "0.014767303 - (((((x788 + x1393) + (x1108 * 2.1543493)) * -0.0017324582) + -0.033914566) * sqrt(x2008 + 1.5720251))"
+  }
+]
